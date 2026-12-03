@@ -1,0 +1,116 @@
+{
+  "sessions": {
+    "107722762666033@lid": {
+      "step": "menu",
+      "values": {},
+      "updatedAt": "2026-11-17T17:53:43.605Z"
+    },
+    "181329945718897@lid": {
+      "step": "menu",
+      "values": {},
+      "updatedAt": "2026-11-17T17:51:26.803Z"
+    },
+    "237133851836586@lid": {
+      "step": "menu",
+      "values": {},
+      "updatedAt": "2026-11-17T17:51:54.224Z"
+    },
+    "14551886106677@lid": {
+      "step": "menu",
+      "values": {},
+      "updatedAt": "2026-11-17T17:52:31.668Z"
+    },
+    "113907549102180@lid": {
+      "step": "menu",
+      "values": {},
+      "updatedAt": "2026-11-19T18:46:15.414Z"
+    }
+  },
+  "requests": {
+    "SAL-454450": {
+      "code": "SAL-454450",
+      "type": "solicitud_atencion",
+      "ownerJid": "107722762666033@lid",
+      "name": "Kiara Otiniano",
+      "dni": "61158189",
+      "phone": "987654321",
+      "service": "Otro servicio",
+      "reason": "Tengo sida",
+      "status": "PENDIENTE DE REVISIÓN",
+      "createdAt": "2026-11-17T05:24:49.834Z"
+    },
+    "SAL-344355": {
+      "code": "SAL-344355",
+      "type": "solicitud_atencion",
+      "ownerJid": "237133851836586@lid",
+      "name": "Adrian vera rondon",
+      "dni": "18383829",
+      "phone": "293838398",
+      "service": "Enfermería",
+      "reason": "Tengo sida",
+      "status": "PENDIENTE DE REVISIÓN",
+      "createdAt": "2026-11-17T17:47:43.857Z"
+    },
+    "SAL-410617": {
+      "code": "SAL-410617",
+      "type": "solicitud_atencion",
+      "ownerJid": "14551886106677@lid",
+      "name": "Luis fabiano Solis Pérez",
+      "dni": "78292146",
+      "phone": "904864529",
+      "service": "Enfermería",
+      "reason": "Me encuentro muy mal de salud , fiebre",
+      "status": "PENDIENTE DE REVISIÓN",
+      "createdAt": "2026-11-17T17:49:01.001Z"
+    },
+    "SAL-366776": {
+      "code": "SAL-366776",
+      "type": "solicitud_atencion",
+      "ownerJid": "181329945718897@lid",
+      "name": "Carlos Adrian Vera Rondon",
+      "dni": "71371773",
+      "phone": "925519224",
+      "service": "Odontología",
+      "reason": "Solicito orientación para comprender mejor mi situación, recibir información general y conocer los pasos que debo seguir para atender mi consulta.",
+      "status": "PENDIENTE DE REVISIÓN",
+      "createdAt": "2026-11-17T17:49:05.499Z"
+    },
+    "SAL-990889": {
+      "code": "SAL-990889",
+      "type": "solicitud_atencion",
+      "ownerJid": "14551886106677@lid",
+      "name": "Andre Pérez",
+      "dni": "76536287",
+      "phone": "983786378",
+      "service": "Medicina general",
+      "reason": "Me encuentro mal de salud",
+      "status": "PENDIENTE DE REVISIÓN",
+      "createdAt": "2026-11-17T17:52:31.668Z"
+    },
+    "SAL-851154": {
+      "code": "SAL-851154",
+      "type": "cita",
+      "ownerJid": "107722762666033@lid",
+      "name": "Kiara Otiniano",
+      "dni": "61157289",
+      "phone": "987654321",
+      "service": "Enfermería",
+      "requestedDate": "20/11/2026 4pm",
+      "reason": "Consultar",
+      "status": "PENDIENTE DE CONFIRMACIÓN",
+      "createdAt": "2026-11-17T17:53:43.605Z"
+    },
+    "SAL-895279": {
+      "code": "SAL-895279",
+      "type": "solicitud_atencion",
+      "ownerJid": "113907549102180@lid",
+      "name": "Emilio Gonzales Flores",
+      "dni": "44445555",
+      "phone": "999999999",
+      "service": "Obstetricia",
+      "reason": "Me duele todo",
+      "status": "PENDIENTE DE REVISIÓN",
+      "createdAt": "2026-11-19T18:46:15.414Z"
+    }
+  }
+}
