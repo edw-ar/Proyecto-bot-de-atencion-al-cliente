@@ -1,0 +1,25 @@
+{
+  "name": "baileys-bottest",
+  "version": "1.0.0",
+  "main": "bot-obf.js",
+  "scripts": {
+    "start": "node bot-obf.js",
+    "check": "node --check bot-obf.js && node --check plugins/Listeners/salud.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@whiskeysockets/baileys": "^6.7.9",
+    "axios": "^1.11.0",
+    "bcryptjs": "^3.0.2",
+    "chokidar": "^5.0.0",
+    "dotenv": "^17.3.1",
+    "fluent-ffmpeg": "^2.1.3",
+    "libphonenumber-js": "^1.12.37",
+    "pg": "^8.18.0",
+    "qrcode-terminal": "^0.12.0",
+    "exceljs": "^4.4.0"
+  }
+}
