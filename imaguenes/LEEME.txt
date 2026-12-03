@@ -1,0 +1,11 @@
+IMÁGENES INTEGRADAS — SALUD-BOT
+
+01 menú: bienvenida, menú y regreso
+02 solicitud de atención: al registrarse con éxito
+03 estado: al solicitar código de consulta
+04 cita: al iniciar solicitud de cita (la fecha está sujeta a confirmación)
+05 servicios y horarios: respuesta de la opción 4
+06 medicamentos: respuesta de la opción 5
+07 finalización: al cerrar la CONVERSACIÓN; la atención médica real no queda finalizada
+
+Todas las imágenes permanecen sin modificaciones. Su asociación se define en plugins/db/salud-config.json
