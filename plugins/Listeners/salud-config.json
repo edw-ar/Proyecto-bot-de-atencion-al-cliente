@@ -1,0 +1,46 @@
+{
+  "enabled": true,
+  "privateChatsOnly": true,
+  "autoStartOnFirstMessage": true,
+  "facilityName": "ESTABLECIMIENTO DE SALUD",
+  "servicesText": "• Medicina general: consultar horario en el establecimiento.\n• Enfermería: consultar horario en el establecimiento.\n• Obstetricia: consultar horario en el establecimiento.\n• Odontología: consultar disponibilidad en el establecimiento.",
+  "medicinesText": "Para conocer la disponibilidad actual de medicamentos, consulta directamente con el personal de farmacia del establecimiento.",
+  "messages": {
+    "welcome": {
+      "text": "🏥 *SISTEMA DE ATENCIÓN DE SALUD RURAL*\n\n¡Hola! Bienvenido/a al asistente virtual de {facilityName}.\n\nEstoy aquí para ayudarte con información y solicitudes de atención.\n\n*Selecciona una opción:*\n\n1️⃣ Registrar una solicitud de atención médica\n2️⃣ Consultar el estado de mi solicitud\n3️⃣ Solicitar una cita médica\n4️⃣ Consultar servicios y horarios\n5️⃣ Consultar información sobre medicamentos\n6️⃣ Finalizar atención\n\n✍️ Responde escribiendo un número del *1 al 6*.",
+      "image": "imaguenes/01-menu-principal.png"
+    },
+    "menu": {
+      "text": "📋 *MENÚ DE ATENCIÓN — SALUD-BOT*\n\n1️⃣ Registrar una solicitud de atención médica\n2️⃣ Consultar el estado de mi solicitud\n3️⃣ Solicitar una cita médica\n4️⃣ Consultar servicios y horarios\n5️⃣ Consultar información sobre medicamentos\n6️⃣ Finalizar atención\n\nResponde con un número del *1 al 6*.",
+      "image": "imaguenes/01-menu-principal.png"
+    },
+    "existingRequest": {
+      "text": "⚠️ Ya tienes una solicitud de {type} en marcha con este DNI. Estado: *{status}*. No necesitas registrar otra del mismo tipo. Para consultar el detalle, selecciona la opción 2 e ingresa tu código y DNI.",
+      "image": ""
+    },
+    "reset": {
+      "image": "imaguenes/01-menu-principal.png"
+    },
+    "requestSaved": {
+      "image": "imaguenes/02-solicitud-registrada.png",
+      "text": "✅ *SOLICITUD DE ATENCIÓN REGISTRADA*\n\n🎫 Código de consulta: *{code}*\nServicio solicitado: {service}\nEstado: *PENDIENTE DE REVISIÓN*\n\nGuarda tu código para consultar el estado en la opción 2. El establecimiento aún debe revisar tu solicitud. No esperes respuesta del bot ante una emergencia."
+    },
+    "askLookupCode": {
+      "image": "imaguenes/03-consultar-estado.png"
+    },
+    "askAppointmentName": {
+      "image": "imaguenes/04-solicitar-cita.png",
+      "text": "🗓️ *SOLICITAR CITA MÉDICA*\nPuedes registrar una fecha preferida; la disponibilidad y la cita deberán confirmarse por el establecimiento.\n\nPara comenzar, escribe tus *nombres y apellidos*."
+    },
+    "servicesInfo": {
+      "image": "imaguenes/05-servicios-horarios.png"
+    },
+    "medicinesInfo": {
+      "image": "imaguenes/06-medicamentos.png"
+    },
+    "goodbye": {
+      "image": "imaguenes/07-finalizar-atencion.png",
+      "text": "✅ *Has finalizado esta conversación con el asistente virtual de {facilityName}.*\n\nEsto no significa que hayas recibido atención médica ni que una cita esté confirmada. Tus solicitudes registradas mantienen su estado.\n\nGracias por comunicarte con nosotros. 💚\nEscribe *hola* para iniciar otra conversación."
+    }
+  }
+}
